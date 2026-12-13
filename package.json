@@ -1,0 +1,23 @@
+{
+  "name": "cermati2026",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Eragradiansyah/cermati2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Eragradiansyah/cermati2026/issues"
+  },
+  "homepage": "https://github.com/Eragradiansyah/cermati2026#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
